@@ -20,7 +20,6 @@
 - [ ] The change is focused and reviewable.
 - [ ] Public APIs, formats, and compatibility implications are documented.
 
-
 ## Contributor identity and attribution
 
 Follow the [shared contributor attribution protocol](https://github.com/usamaizm/AIDB/blob/main/docs/CONTRIBUTOR_ATTRIBUTION.md).

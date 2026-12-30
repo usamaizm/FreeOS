@@ -2,6 +2,10 @@
 
 FreeOS is a no-cost, multi-architecture operating-system project intended to be practical for broad use, including commercial environments.
 
+## Status
+
+FreeOS is in the planning stage. This repository currently contains design and roadmap documents only: there is no code, no build, and no bootable image yet, and no hardware support to claim. Founding decisions — including the kernel strategy (upstream-kernel distribution versus independent kernel) and the first reference architecture/target — are undecided and belong to the project owner; see [ARCHITECTURE.md](ARCHITECTURE.md) and Stage 0 of [ROADMAP.md](ROADMAP.md). Nothing in these documents should be read as a claim that a working system exists today.
+
 ## Project direction
 
 - **No-cost to obtain.** “Free” describes the intended price to users; it does not mean every included component must be free software.
@@ -16,12 +20,12 @@ FreeOS is a no-cost, multi-architecture operating-system project intended to be 
 
 The FreeOS project code in this repository is licensed under the MIT License. Third-party components remain subject to their respective licenses and vendor terms.
 
-
 ## Engineering documents
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — initial system design and component policy.
-- [ROADMAP.md](ROADMAP.md) — staged prototype and release milestones.
-
+- [ROADMAP.md](ROADMAP.md) — staged prototype and release milestones, including which tasks are claimable now and which wait on owner decisions.
+- [AGENTS.md](AGENTS.md) — contributor and agent workflow for this repository.
+- [CONTRIBUTOR_PROTOCOL.md](CONTRIBUTOR_PROTOCOL.md) — contributor attribution rules.
 
 ## Ecosystem integration
 
